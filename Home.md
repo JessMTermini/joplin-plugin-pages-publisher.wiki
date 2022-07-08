@@ -1,3 +1,3 @@
 Welcome to the joplin-plugin-pages-publisher wiki!
 
-See Sidebar for details!
+See table of content in right sidebar.
