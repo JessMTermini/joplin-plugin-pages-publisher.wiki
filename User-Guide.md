@@ -65,7 +65,7 @@ Click Generate button, all necessary files of your site will be generated. And t
 Congratulation, Your Github Pages website is ready now!
 
 
-**Q&A**
+# **Q&A**
 **Q: Does this plugin support extended Markdown syntaxes in my notes?**
 
 A: Yes. This plugin will respect all extended Markdown syntaxes enabled in Joplin Setting.
