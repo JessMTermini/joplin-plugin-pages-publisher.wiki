@@ -64,6 +64,7 @@ Here are explanation of concepts:
 ## Step 3: Select your custom theme in UI, and generate
 Open Site panel, and select your theme to take effect.
 
+![image](https://user-images.githubusercontent.com/100001251/178024618-b1e43e8c-8011-4a58-b957-e472ed6a4896.png)
 
 
 Click generate button to see final result.
