@@ -14,7 +14,7 @@ Related Github docs about token(If you are concerned):
 ## Step 1: Open this plugin's UI
 Joplin -> Menu -> Tools -> Open Pages Publisher, to open this plugin's UI.
 
-
+![image](https://user-images.githubusercontent.com/100001251/178020549-109600ea-b3d5-4a82-a8ce-3fe1c1aa0f4b.png)
 
 Now you can see four tabs on top:
 
@@ -23,6 +23,7 @@ Now you can see four tabs on top:
 3. Articles
 4. Github
 
+![image](https://user-images.githubusercontent.com/100001251/178020599-1e46d3a4-d798-47d5-9df7-83faa58e3e7e.png)
 
 ## Step 2: Set up Site
 In Site panel, you can define some global data and behavior for you site.
@@ -31,24 +32,24 @@ The Theme is the most important configuration item. A theme is a set of pages' t
 
 Within the Default theme, Site Name field is required. Fill it and save Site configuration.
 
-
+![image](https://user-images.githubusercontent.com/100001251/178020655-6805be84-215d-4125-996b-315b2d0bb1fb.png)
 
 ## Step 3: Set up Pages
 In Pages panel, we see four pages in list. This means there will be four types of page in our site, defined by the Default theme.
 
-
+![image](https://user-images.githubusercontent.com/100001251/178020696-1e541b4c-b505-46dd-9c7c-0f41771c2b45.png)
 
 These four pages are all customizable, which means we can define some data or behavior for that page. Please customize them one by one, as you like.
 
 ## Step 4: Add some Articles
 In Articles panel, You can search some Joplin notes and add them to Published area. Notes in Published area will be transformed to HTML documents, using the template defined by theme.
 
-
+![image](https://user-images.githubusercontent.com/100001251/178020773-5bb0fef8-b0f2-4bdd-b920-be13a8bdd50e.png)
 
 ## Step 5: Set up Github inforamtion
 In Github panel, fill in your github information. For common users, User Name and Email will be enough.
 
-
+![image](https://user-images.githubusercontent.com/100001251/178020852-3005a944-aec4-4317-b59b-05b449a95d01.png)
 
 ## Step 6: Generate site and Publish
 Click Generate button, all necessary files of your site will be generated. And then click Publish button, they will be pushed into your Github repository.
